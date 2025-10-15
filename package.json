@@ -1,0 +1,51 @@
+{
+  "name": "html-css-screenshot-generator-puppeteer",
+  "version": "1.0.0",
+  "description": "Professional HTML & CSS Screenshot Generator with Puppeteer - Production Ready",
+  "main": "public/index.html",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "deploy": "vercel --prod",
+    "test-api": "node test/test-api.js",
+    "clean": "rm -rf dist .vercel",
+    "lint": "eslint src/",
+    "format": "prettier --write src/"
+  },
+  "keywords": [
+    "html",
+    "css",
+    "screenshot",
+    "puppeteer",
+    "generator",
+    "tool",
+    "uplers",
+    "mavlers"
+  ],
+  "author": "Uplers/Mavlers Team",
+  "license": "MIT",
+  "dependencies": {
+    "chrome-aws-lambda": "^10.1.0",
+    "puppeteer-core": "^21.5.2"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-legacy": "^4.1.1",
+    "autoprefixer": "^10.4.21",
+    "eslint": "^8.57.1",
+    "prettier": "^3.6.2",
+    "vite": "^4.5.14"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-username/html-css-screenshot-tool.git"
+  },
+  "bugs": {
+    "url": "https://github.com/your-username/html-css-screenshot-tool/issues"
+  },
+  "homepage": "https://your-tool.vercel.app"
+}
